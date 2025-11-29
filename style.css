@@ -1,0 +1,21 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+}
+.card{
+   
+    border-radius: 20px;
+    background-color: bisque;
+    color:rgb(194, 123, 37);
+}
+.card:hover{
+    filter: brightness(1.4);
+    cursor: pointer;
+}
+.card-text{
+    text-align: center;
+}
+
+    
+
+
